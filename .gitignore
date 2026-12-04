@@ -1,0 +1,70 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# --- Secrets (never commit keys) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Runtime data (SQLite, logs, kill switch) ---
+data/
+KILL
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+logs/
+
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Node / web-next (also in web-next/.gitignore) ---
+node_modules/
+.next/
+web-next/out/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Editors / OS ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Local agent / tool settings (personal) ---
+.claude/
+
+# --- Agent instruction files (local only) ---
+CLAUDE.md
+AGENTS.md
+ANALYSIS.md
+
+/web-next/AGENTS.md
